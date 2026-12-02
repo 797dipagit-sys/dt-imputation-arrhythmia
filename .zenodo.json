@@ -1,0 +1,12 @@
+{
+  "title": "Diffusion-Transformer imputation for cardiac arrhythmia data: code and results",
+  "upload_type": "software",
+  "description": "Code, fold-level results and figures for a leakage-free comparison of thirteen imputation methods (statistical, tree-ensemble, lightweight deep-learning and a Diffusion-Transformer) on the UCI Cardiac Arrhythmia dataset under MCAR, MAR and MNAR missingness at 10-60%.",
+  "creators": [
+    {"name": "Das, Dipalika", "affiliation": "Trident Academy of Creative Technology, Bhubaneswar, India"},
+    {"name": "Nayak, Maya", "affiliation": "Trident Academy of Creative Technology, Bhubaneswar, India"}
+  ],
+  "license": "MIT",
+  "keywords": ["missing data", "imputation", "MCAR", "MAR", "MNAR", "cardiac arrhythmia", "transformer", "diffusion"],
+  "access_right": "open"
+}

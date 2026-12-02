@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "Diffusion-Transformer imputation for cardiac arrhythmia data: code and results"
+authors:
+  - family-names: Das
+    given-names: Dipalika
+    affiliation: "Dept. of MCA, Trident Academy of Creative Technology, Bhubaneswar, India"
+  - family-names: Nayak
+    given-names: Maya
+    affiliation: "Dept. of MCA, Trident Academy of Creative Technology, Bhubaneswar, India"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+keywords: [missing data, imputation, MCAR, MAR, MNAR, cardiac arrhythmia, transformer, diffusion]
