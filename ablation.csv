@@ -1,0 +1,7 @@
+Metric,Comparison,MeanDiff,Wilcoxon_p
+RMSE,DiffusionTransformer vs DT-noAttention,-0.3677,7.62939453125e-05
+RMSE,DiffusionTransformer vs Transformer,1.4708,1.52587890625e-05
+Accuracy,DiffusionTransformer vs DT-noAttention,0.0069,0.06653594970703125
+Accuracy,DiffusionTransformer vs Transformer,-0.0015,0.6705245971679688
+AUC_ROC,DiffusionTransformer vs DT-noAttention,-0.001,0.7660293579101562
+AUC_ROC,DiffusionTransformer vs Transformer,-0.0025,0.15404510498046875
